@@ -1,27 +1,80 @@
-#container {
+/* Card styling */
+ion-card {
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+/* Form & List Card */
+.form-card,
+.list-card {
+  border-radius: 16px;
+}
+
+/* Card text */
+ion-card-title {
+  font-weight: 600;
+}
+
+ion-card-subtitle {
+  font-size: 13px;
+  color: var(--ion-color-medium);
+}
+
+/* Form item */
+ion-item {
+  --border-radius: 12px;
+}
+
+/* Button styling */
+ion-button {
+  border-radius: 14px;
+  text-transform: none;
+  font-weight: 500;
+}
+
+/* Avatar */
+ion-avatar {
+  background: #e0e7ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1e40af;
+}
+
+/* Profile preview and list avatar images */
+.profile-preview img,
+.list-avatar img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.list-avatar {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Action buttons */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.action-buttons ion-button {
+  min-width: 72px;
+  --padding-start: 8px;
+  --padding-end: 8px;
+  font-size: 13px;
+}
+
+/* Empty text */
+.empty-text {
   text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
-}
-
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
-}
-
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
-  margin: 0;
-}
-
-#container a {
-  text-decoration: none;
+  color: var(--ion-color-medium);
+  margin-top: 24px;
+  font-style: italic;
 }
